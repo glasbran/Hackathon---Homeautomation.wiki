@@ -16,4 +16,7 @@ Supports: Wemo Switch
 
 [Script to control Belkin WeMo #1](http://wemo.forumatic.com/viewtopic.php?f=2&t=5)
 [Script to control Belkin WeMo #2](http://moderntoil.com/?p=839&cpage=1)
-Supports: Wemo Switch (untested)## 
+Supports: Wemo Switch (untested)
+
+[Raspberry Pi WEMO Control Center](http://www.instructables.com/id/Raspberry-Pi-WEMO-Control-Center/?ALLSTEPS)
+Supports: Wemo Light & Plug switches
