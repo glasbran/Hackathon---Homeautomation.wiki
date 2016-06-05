@@ -29,11 +29,22 @@ In order to connect to the Raspberry Pi using `ssh` you have to connect to the W
 | ------------- |-------------:|
 | Homeautomation_Hackathon | Password1! |
 
-Afterwards, you can ssh to the Pi using the following command: `ssh pi@192.168.178.1`. When aked to provide a password, enter `Password1!`.
+Afterwards, you can ssh to the Pi using the following command: `ssh pi@192.168.10.1`. When aked to provide a password, enter `Password1!`.
 
 # Raspberry Pi Wifi router setup
 In order to use the Raspberry Pi as a central management point and circumventing potential problems with the available Wifi at the Hackathon, the Raspberry Pi will use a [Bolse 300mbps Wifi Wireless-N USB adapter](http://www.mybolse.com/product/detail_B00HZYXHJU.html) to act as an independent wifi router.
 
 The tutorial available at [Raspberry HQ](http://raspberrypihq.com/how-to-turn-a-raspberry-pi-into-a-wifi-router/) was used to setup the access point and DHCP service. 
 
-Fortunately the USB Wifi dongle was successfully detected, without the need of installing a third party driver. The next step is installing `hostapd` and `isc-dhcp-server` as shown in the tutorial. In opposite to the tutorial we used the current version 2.0 of `hostapd` available from [jenssegers' Github repository](https://github.com/jenssegers/RTL8188-hostapd) 
+Fortunately the USB Wifi dongle was successfully detected, without the need of installing a third party driver. 
+
+## Access point configuration configuration
+In order to use the Raspberry Pi as access point, `hostapd` needs to be installed, as described in [the tutorial](http://raspberrypihq.com/how-to-turn-a-raspberry-pi-into-a-wifi-router/). In opposite to the tutorial we used the current version 2.0 of `hostapd` available from [jenssegers' Github repository](https://github.com/jenssegers/RTL8188-hostapd).
+
+The access point was configured using the following credentials:
+| SSID | Password |
+| ------------- |-------------:|
+| Homeautomation_Hackathon | Password1! |
+
+## DHCP configuration
+The DHCP service was configured as described in [the tutorial](http://raspberrypihq.com/how-to-turn-a-raspberry-pi-into-a-wifi-router/).
