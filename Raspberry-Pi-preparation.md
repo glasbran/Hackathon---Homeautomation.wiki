@@ -42,6 +42,7 @@ Fortunately the USB Wifi dongle was successfully detected, without the need of i
 In order to use the Raspberry Pi as access point, `hostapd` needs to be installed, as described in [the tutorial](http://raspberrypihq.com/how-to-turn-a-raspberry-pi-into-a-wifi-router/). In opposite to the tutorial we used the current version 2.0 of `hostapd` available from [jenssegers' Github repository](https://github.com/jenssegers/RTL8188-hostapd).
 
 The access point was configured using the following credentials:
+
 | SSID | Password |
 | ------------- |-------------:|
 | Homeautomation_Hackathon | Password1! |
