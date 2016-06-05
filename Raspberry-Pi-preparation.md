@@ -38,7 +38,7 @@ The tutorial available at [Raspberry HQ](http://raspberrypihq.com/how-to-turn-a-
 
 Fortunately the USB Wifi dongle was successfully detected, without the need of installing a third party driver. 
 
-## Access point configuration configuration
+## Access point configuration configuration (hostapd)
 In order to use the Raspberry Pi as access point, `hostapd` needs to be installed, as described in [the tutorial](http://raspberrypihq.com/how-to-turn-a-raspberry-pi-into-a-wifi-router/). In opposite to the tutorial we used the current version 2.0 of `hostapd` available from [jenssegers' Github repository](https://github.com/jenssegers/RTL8188-hostapd).
 
 The access point was configured using the following credentials:
@@ -47,5 +47,19 @@ The access point was configured using the following credentials:
 | ------------- |-------------:|
 | Homeautomation_Hackathon | Password1! |
 
-## DHCP configuration
+## DHCP configuration (isc-dhcp-server)
 The DHCP service was configured as described in [the tutorial](http://raspberrypihq.com/how-to-turn-a-raspberry-pi-into-a-wifi-router/).
+
+## Fixed IP addresses for IoT devices
+In order to bridge the IoT devices into the cloud, it must be possible to assign them fixed IP addresses through the DHCP server. This can be done, by adding the following lines for each device with their respective IP, MAC address and name in the dhcpd configuration file located at `/etc/dhcp/dhcpd.conf`:
+
+```
+host Accountant {
+    hardware ethernet XX:XX:XX:XX:XX:XX;
+    fixed-address 192.168.10.XX;
+}
+```
+
+The MAC address can be detected, after the initial connection with the access point using the python script by [Canadian Luke](http://askubuntu.com/users/89412/canadian-luke) published at [AskUbuntu.com](http://askubuntu.com/a/553387) showing all current dhcp-leases with their respective MAC addresses. The script can be executed using the alias `lease_report` on our Pi.
+
+After the fixed IP was added to the `dhcpd.conf` file, the Raspberry Pi needs to be rebooted.
