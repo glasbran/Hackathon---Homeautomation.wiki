@@ -9,5 +9,12 @@ Initially an `apt-get update & apt-get upgrade` was performed, followed by insta
 * vim
 * wget
 * git
+
 Afterwards the ssh daemon was configured to allow public/private key authentication and the password of the `pi`-user was changed to `Password1!`. Since this is a demo environment, this weak and publicly available password is good enough. For production use, this should be changed to a public/private key only authentication.
 
+# Raspberry Pi Wifi router setup
+In order to use the Raspberry Pi as a central management point and circumventing potential problems with the available Wifi at the Hackathon, the Raspberry Pi will use a [Bolse 300mbps Wifi Wireless-N USB adapter](http://www.mybolse.com/product/detail_B00HZYXHJU.html) to act as an independent wifi router.
+
+The tutorial available at [Raspberry HQ](http://raspberrypihq.com/how-to-turn-a-raspberry-pi-into-a-wifi-router/) was used to setup the access point and DHCP service. 
+
+Fortunately the USB Wifi dongle was successfully detected, without the need of installing a third party driver. The next step is installing `hostapd` and `isc-dhcp-server` as shown in the tutorial.
