@@ -10,3 +10,6 @@ Criticism can be seen in not solving a real problem in taking care of your baby,
 This kit consists of a lightbulb and a switch for control. The advantage is 80% less energy consumption in comparison to normal lightbulb according to the manufacturer. This kit can also be connected to smart devices (iOS or Android).
 
 ## elgato
+### eve energy
+
+Can only be connected with Apple devices, which leads to a restricted usergroup. The socket provides information about energy consumption per day, week or month. Another service is the possibility to connect it with Siri, which makes it possible to control it via voice command. Lamps can be switched of by telling Siri to do so. Obviously this would need an eve energy for every electronic device in your household. Devices can be grouped and you can switch on or off them simultaniously. 
