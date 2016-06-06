@@ -7,6 +7,7 @@ Organisation name: HomeAutomation
 
 Departement: dev
 
+
 >**The following text is *depricated* as there is no VPN needed to connect the client to the platform**
  
 #Container
