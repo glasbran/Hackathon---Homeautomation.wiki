@@ -2,14 +2,16 @@
 
 In the following you will find potential services classified according to scope of application:
 
-## 
+## Control of Lights
+      turn on WeMo Switch automatically at sunset
+      automatically turn off your lights when it is time for bed
 ## Energy 
+      log electricity usage (on/off)
 ## Communication
 ### Google
 ### Alexa 
-     1 turn on WeMo Switch automatically at sunset
-     2 automatically turn off your lights when it is time for bed
-     3 log electricity usage (on/off)
+
+
      4 toggle on/off WeMo Switch when you arrive at/leave home  
      5 every day at (time) turn the lights on/off
      6 turn on (porch) lights when I get close to home
