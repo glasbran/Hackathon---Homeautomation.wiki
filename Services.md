@@ -30,7 +30,7 @@ In the following you will find potential services classified according to scope 
      * sensors measure limit values (emissions) in the air and alert if necessary
      * automatically adjustment of heating and air condition with respect to outside temperature
      * connected door bell and possibility to open door remotely via smartphone
-     * shutters close automatically in the evening when nobody is at home or goes to bed and open in the morning if person    wakes up (alarm goes on)
+     * shutters close automatically in the evening when nobody is at home or goes to bed and open in the morning if person wakes up (alarm goes on)
 
 
 
