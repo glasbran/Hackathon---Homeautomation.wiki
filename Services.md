@@ -3,7 +3,7 @@
 In the following you will find potential services classified according to scope of application:
 
 ## Control of Lights
-      *turn on WeMo Switch automatically at sunset
+      + turn on WeMo Switch automatically at sunset
       * automatically turn off your lights when it is time for bed
 ## Energy 
       * log electricity usage (on/off)
