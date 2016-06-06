@@ -20,7 +20,7 @@ In the following you will find potential services classified according to scope 
      * monitor daily cost rise (via Mail)
      * track my WeMo bulb usage in Google drive
 ### Alexa 
-     * Alexa, trigger turn on the lights
+     * Alexa: trigger turn on the lights
      * Alexa: bedtime, turn off WeMo light switches 
 
 
