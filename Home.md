@@ -10,9 +10,9 @@ Describing the [Business Model](../wiki/Business-Model)
 
 Describing the [MVP & Value Driver](../wiki/MVP-&-Value-Driver)
 
-Which are the [Possibilities, Potential and Boundries](../wiki/possiblities,-potential-and-boundries) of the platform
+Which are the [Possibilities, Potential and Boundries](../wiki/Possibilities,-Potential-and-Boundaries) of the platform
 
-[Presentation](../wiki/presentation) of the results
+[Presentation](../wiki/Presentation) of the results
 
 
 
@@ -21,7 +21,7 @@ Which are the [Possibilities, Potential and Boundries](../wiki/possiblities,-pot
 
 ###Architecture
 
-[Product Describtion and Criticism](../wiki/product-describtion-and-criticism) of the given devices
+[Product Describtion and Criticism](../wiki/Product-Describtion-and-Criticism) of the given devices
 
 
 
