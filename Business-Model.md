@@ -5,3 +5,7 @@ The Business Model Canvas is a method to develop new or document existing busine
 # Business Model Homeautomation 
 ![Business Model Canvas](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/images/BusinessModelCanvas.jpg)
 
+
+
+
+
