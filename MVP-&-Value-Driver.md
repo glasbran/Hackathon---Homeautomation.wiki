@@ -23,3 +23,9 @@ The MVP of our homeautomation consists of:
      1 
      2
      3
+
+# Value Driver
+
+•Integration mit Nutzern
+•IoTgibt Feedback an Benutzer und macht Abläufe und Zustände sichtbar
+•IoTbeeinflusst oder verändert das Verhalten von Nutzern
