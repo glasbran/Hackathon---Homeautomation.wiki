@@ -1,4 +1,4 @@
-# Product Description and Criticism
+# Product Description and Criticism Classified by Manufacturer
 
 ## Belkin
 ### WeMo Baby 
