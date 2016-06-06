@@ -26,6 +26,16 @@ The MVP of our homeautomation consists of:
 
 # Value Driver
 
-•Integration mit Nutzern
-•IoTgibt Feedback an Benutzer und macht Abläufe und Zustände sichtbar
-•IoTbeeinflusst oder verändert das Verhalten von Nutzern
+To different types of value drivers can be distinguished:
+
+## Machine-to-Machine (M2M)
+    * capturing of objects and surroundings for automated control of activities 
+           1. IoT technology captures and identifies objects as part of the process (gates or tracing) 
+           2. IoT technology sensor captures condition of surroundings 
+           3. protection of integrity and product origin
+
+## Integration of user
+    * IoT provides feedback to user and displays processes and conditions
+    * IoT influences and/or changes the user's behavior 
+
+With regard to the services provided the core value driver encompasses the integration of a user. Bluemix provides feedback to the user about 
