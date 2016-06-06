@@ -14,3 +14,12 @@ Das MVP umfasst die Kernfunktionalität, die erlaubt, dass das Produkt zum Einsa
      4 Go-to-Market Zeit reduzieren
      5 Grundlage für andere Produkte schaffen
 
+## Definition des MVPs für die IoT Homeautomation
+
+Die Basis für unser Produkt stellen das Raspberry Pi (siehe Raspberry Pi Wiki), die IoT Plattform IBM Bluemix (siehe Bluemix Wiki) und die Homeautomation von Produkte (siehe Produkt Wiki) von Belkin dar.
+
+Das MVP unseres Hackathon umfasst folgende Features:
+
+     1 
+     2
+     3
