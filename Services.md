@@ -9,6 +9,7 @@ In the following you will find potential services classified according to scope 
      * every day at (time) turn the lights on/off
      * turn on (porch) lights when I get close to home
      * turn on the lights when I wake up
+     * lamps adjust their brightness dependent on the environmental light conditions automatically
 ## Energy Saving
      * log electricity usage (on/off)
      * WeMo notifications (alert if certain energy amount is exceeded)
@@ -24,6 +25,12 @@ In the following you will find potential services classified according to scope 
      * Alexa: bedtime, turn off WeMo light switches 
 
 ## Other Services
+     * Baby monitor alerts the parent via push notification on smartphone
+     * smoke detectors send alterts via push notification on inhabitants smartphone 
+     * sensors measure limit values (emissions) in the air and alert if necessary
+     * automatically adjustment of heating and air condition with respect to outside temperature
+     * connected door bell and possibility to open door remotely via smartphone
+     * shutters close automatically in the evening when nobody is at home or goes to bed and open in the morning if person    wakes up (alarm goes on)
 
 
 
