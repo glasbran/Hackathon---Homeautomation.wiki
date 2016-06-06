@@ -8,3 +8,7 @@ This can be adapted to water heating supplies, which can cut down water and ener
 Home automation allows the control of doors, e.g. closing the garage door with a remote control or a accoustical signal. This leads to another important potential of home automation, which is the security aspect. The door can lock itself and potentially send an emergency signal if a violent access occurs. Sensor can also measure carbon monoxide and alert the inhabitants if the boundary value is reached. Another way of using IoT in daily life is a baby mattress against crib death, which sends an alert if the baby stops breathing.
 
 # Boundaries
+
+If the power supply or the internet connection is interrupted, the services cannot be processed. This leads to issues, because of network connection problems and disfunction of needed and daily used services. 
+
+Security is a main aspect of the potential, but of the boundaries as well. If you control your door lock with a remote the signal can be used and modified to allow unauthorized access to your home. 
