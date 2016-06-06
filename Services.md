@@ -1,7 +1,12 @@
 # Services
 
+In the following you will find potential services classified according to scope of application:
+
 ## 
-## 
+## Energy 
+## Communication
+### Google
+### Alexa 
      1 turn on WeMo Switch automatically at sunset
      2 automatically turn off your lights when it is time for bed
      3 log electricity usage (on/off)
