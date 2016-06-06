@@ -6,7 +6,7 @@ WeMo Baby is a baby monitor which is compatible with Apple products such as iPad
 Criticism can be seen in not solving a real problem in taking care of your baby, because you can hear it from far distances but cannot help the baby via that device. The only purpose is the transport of the information that the baby cries.
 
 ### WeMo Switch + Motion
-
+This device can be used to switch devices on and off remotely and schedules can be set easily. The sensor detects motion from up to 10 feet away and remotely turns the device on or of according to the individuals preference. The sensor itself is connected with a cord.
 
 ## Osram
 ### Osram LIGHTIFY Starter Kit 
