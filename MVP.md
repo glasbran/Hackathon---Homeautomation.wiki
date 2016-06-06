@@ -1,6 +1,6 @@
 # Minimum Viable Product (MVP)
 
-**"You're selling the vision and delivering the minimun feature set to visionaries, not everyone." - Steve Blank**
+*"You're selling the vision and delivering the minimun feature set to visionaries, not everyone." - Steve Blank*
 
 Das MVP ist ein Produkt, dass über ausreichende Funktionalität verfügt, um validierte Erkenntnisse über das Produkt zu generieren, als auch die Grundlage für kontinuierlichen Weiterentwicklung bildet. Der Vorteil des MVPs ist, dass Kosten und Risiken minimiert werden. Dies wird bedingt durch die geringere Funktionalität und den geringen Entwicklungsaufwand. Verglichen dazu birgt ein Produkt mit vielen Features ein höheres Risiko bei Misserfolg durch erhöhte Entwicklungskosten. 
 
