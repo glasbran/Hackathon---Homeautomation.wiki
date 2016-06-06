@@ -5,6 +5,9 @@
 WeMo Baby is a baby monitor which is compatible with Apple products such as iPad, iPhone or iPod. Therefore you only need to carry one device in order to hear your baby. The advantage in comparison to a traditional baby monitor is that you can connect with the WeMo Baby even in great distances and connect more than one device.
 Criticism can be seen in not solving a real problem in taking care of your baby, because you can hear it from far distances but cannot help the baby via that device. The only purpose is the transport of the information that the baby cries.
 
+### WeMo Switch + Motion
+
+
 ## Osram
 ### Osram LIGHTIFY Starter Kit 
 This kit consists of a lightbulb and a switch for control. The advantage is 80% less energy consumption in comparison to normal lightbulb according to the manufacturer. This kit can also be connected to smart devices (iOS or Android).
