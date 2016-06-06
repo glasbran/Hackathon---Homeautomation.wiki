@@ -2,23 +2,23 @@
 
 *"You're selling the vision and delivering the minimun feature set to visionaries, not everyone." - Steve Blank*
 
-Das MVP ist ein Produkt, dass über ausreichende Funktionalität verfügt, um validierte Erkenntnisse über das Produkt zu generieren, als auch die Grundlage für kontinuierlichen Weiterentwicklung bildet. Der Vorteil des MVPs ist, dass Kosten und Risiken minimiert werden. Dies wird bedingt durch die geringere Funktionalität und den geringen Entwicklungsaufwand. Verglichen dazu birgt ein Produkt mit vielen Features ein höheres Risiko bei Misserfolg durch erhöhte Entwicklungskosten. 
+The MVP is a product which has enough features to earn validated experiences and insights about the product and enables continuous development. The main benefit is, that gathering the information via a MVP is cost efficient in comparison to the usage of a product with all possible features. The concept of a MVP minimizes risks in case of a failure of the product. A market analysis can be conducted beforehand.
 
-Das MVP umfasst die Kernfunktionalität, die erlaubt, dass das Produkt zum Einsatz kommt. Anfangs wird das Produkt einem Teil der möglichen Kunden, wie early adopters, zur Verfügung gestellt. Dadurch soll Feedback generiert werden, welches die Basis für das weitere Vorgehen bildet.
+For test purposes the product is typically deployed to a subset of possible customers, e.g. early adopters that will provide feedback for further enhancement. This helps to build up a complete product vision. This process maximizes the information learned about the customer per dollar spent and leads to more satisfied customers if the final product is deployed.
 
-## Zweck eines MVP
+## Purpose
 
-     1 Möglichkeit die Produkthypothese unter minimalem Einsatz von Ressourcen zu testen
-     2 Lernmöglichkeiten schaffen
-     3 Minimierung von Entwicklungszeiten
-     4 Go-to-Market Zeit reduzieren
-     5 Grundlage für andere Produkte schaffen
+     1 Testing the product with minimal resources
+     2 Accelerate improvement and learning
+     3 Avoid overtime in engineering hours
+     4 Generate a possibility for fast go to market
+     5 Building a base for other products
 
-## Definition des MVPs für die IoT Homeautomation
+## Definition of the MVP for our homeautomation hackathon
 
-Die Basis für unser Produkt stellen das Raspberry Pi (siehe Raspberry Pi Wiki), die IoT Plattform IBM Bluemix (siehe Bluemix Wiki) und die Homeautomation von Produkte (siehe Produkt Wiki) von Belkin dar.
+The basis of our homeautomation hackathon is a Raspberry Pi (see Raspberry Pi wiki), the IoT plattform IBM Bluemix (see Bluemix wiki) and the homeautomation products (see product wiki) by Belkin.
 
-Das MVP unseres Hackathon umfasst folgende Features:
+The MVP of our homeautomation consists of:
 
      1 
      2
