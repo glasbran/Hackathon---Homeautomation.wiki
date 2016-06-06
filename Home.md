@@ -21,7 +21,8 @@ Which are the [Possibilities, Potential and Boundries](../wiki/Possibilities,-Po
 
 ###Architecture
 
-[Product Describtion and Criticism](../wiki/Product-Describtion-and-Criticism) of the given devices
+[Product Description and Criticism](../wiki/Product-Describtion-and-Criticism) of the given devices
 
+[Rasberry Pi preperation](../wiki/Rasberry-Pi-preperation) shows how the hardware setup of the client is done
 
 
