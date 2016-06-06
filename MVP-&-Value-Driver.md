@@ -38,4 +38,4 @@ To different types of value drivers can be distinguished:
     * IoT provides feedback to user and displays processes and conditions
     * IoT influences and/or changes the user's behavior 
 
-With regard to the services provided the core value driver encompasses the integration of a user. Bluemix provides feedback to the user about 
+With regard to the services provided the core value driver encompasses the integration of a user. Bluemix provides feedback to the user about e.g. energy consumption, a baby's crying activity etc. 
