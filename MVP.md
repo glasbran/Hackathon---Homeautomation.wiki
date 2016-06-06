@@ -6,8 +6,8 @@ Das MVP umfasst die Kernfunktionalität, die erlaubt, dass das Produkt zum Einsa
 
 ## Zweck eines MVP
 
-*1 Möglichkeit die Produkthypothese unter minimalem Einsatz von Ressourcen zu testen
-*2 Lernmöglichkeiten schaffen
-*3 Minimierung von Entwicklungszeiten
-*4 Go-to-Market Zeit reduzieren
-*5 Grundlage für andere Produkte schaffen
+     1 Möglichkeit die Produkthypothese unter minimalem Einsatz von Ressourcen zu testen
+     2 Lernmöglichkeiten schaffen
+     3 Minimierung von Entwicklungszeiten
+     4 Go-to-Market Zeit reduzieren
+     5 Grundlage für andere Produkte schaffen
