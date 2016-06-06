@@ -2,10 +2,17 @@
 
 ## Belkin
 ### WeMo Baby 
-WeMo Baby is a baby monitor which is compatible with Apple products such as iPad, iPhone or iPod. Therefore you only need to carry one device in order to hear your baby.
+WeMo Baby is a baby monitor which is compatible with Apple products such as iPad, iPhone or iPod. Therefore you only need to carry one device in order to hear your baby. The advantage in comparison to a traditional baby monitor is that you can connect with the WeMo Baby even in great distances and connect more than one device.
+Criticism can be seen in not solving a real problem in taking care of your baby, because you can hear it from far distances but cannot help the baby via that device. The only purpose is the transport of the information that the baby cries.
 
-WeMo Baby macht ein Babyphone aus Ihrem iPad, iPhone oder iPod touch. So brauchen Sie kein zusätzliches Gerät bei sich zu haben, um auf Ihr Baby aufzupassen. Sie können Ihren vorhandenen WLAN-Router nutzen, um drahtlos Geräusche vom Kinderzimmer auf Ihr Mobilgerät zu übertragen. Laden Sie einfach die kostenlose WeMo Baby App auf Ihr Tablet oder Smartphone herunter, um Ihrem Baby zuzuhören, wenn Sie in einem anderen Zimmer oder im Garten beschäftigt sind. So haben Sie mehr Zeit für den Haushalt, für Gartenarbeit und zum Entspannen. Sie merken sofort, wenn Ihr Baby Sie braucht. WeMo Baby kann mit verschiedenen Mobilgeräten gleichzeitig genutzt werden. So können mehrere Leute gleichzeitig zuhören. 
+### WeMo Switch + Motion
+This device can be used to switch devices on and off remotely and schedules can be set easily. The sensor detects motion from up to 10 feet away and remotely turns the device on or of according to the individuals preference. The sensor itself is connected with a cord.
 
 ## Osram
+### Osram LIGHTIFY Starter Kit 
+This kit consists of a lightbulb and a switch for control. The advantage is 80% less energy consumption in comparison to normal lightbulb according to the manufacturer. This kit can also be connected to smart devices (iOS or Android).
 
 ## elgato
+### eve energy
+
+Can only be connected with Apple devices, which leads to a restricted usergroup. The socket provides information about energy consumption per day, week or month. Another service is the possibility to connect it with Siri, which makes it possible to control it via voice command. Lamps can be switched of by telling Siri to do so. Obviously this would need an eve energy for every electronic device in your household. Devices can be grouped and you can switch on or off them simultaniously. 
