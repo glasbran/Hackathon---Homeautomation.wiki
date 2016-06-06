@@ -8,15 +8,21 @@ residential expansion of building automation
 
 # Connects simultaneous Innovations -and- research processes:IBM Bluemix as IoT platform (PaaS) and Raspberry Pi
 ## Bluemix operation: Key rake technologies for running the apps
-• OpenStack (1)
-• Docker (2)
-• Cloud Foundry (3)
-• Open Whisk (4)
+* OpenStack (1)
+* Docker (2)
+* Cloud Foundry (3)
+* Open Whisk (4)
 
 
 ## Raspberry Pi
 single board computer that runs on Linux. The connection with the smart device allows him to collect smart device's data and send them via Internet to a webapp (IBM Bluemix IoT platform).
 
+# Exploration experiment, evaluate ideas, scenarios and concepts in applications from the real world
+ * Technical methods and systems in a house established to increase the quality of living
+ * Safe and efficient use of energy by using networked and remotely controllable devices, installations and automated processes
 
+## scenarios
+* In a high power electrical consumption, a safety message can be issued (sensors) and the user can remotely
+turn the lights off
 
 
