@@ -1,4 +1,11 @@
-# Wemo
+This page documents the application running on the local Raspberry Pi, enabling the connection between the Homeautomation devices and the IBM BlueMix platform.
+
+# Helper Libraries
+Due to the reduced scope of this project, the re-use of previously developed home control applications is required. Unfortunately there has not been any endavour to bridge Homekit enabled devices into the IBM BlueMix cloud platform. However there has been projects, trying to control different devices without the need of a smartphone. We will use their skeleton to collect the data and provide an interface to control the devices.
+
+In the upcoming chapter we will present libraries we found, collected and finally evaluated for their applicability.
+
+## Wemo
 [Python Control](https://github.com/iancmcc/ouimeaux)
 Supports: WeMo Switch, Light Switch, Insight Switch and Motion
 
