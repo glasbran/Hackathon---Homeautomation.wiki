@@ -23,5 +23,7 @@ In the following you will find potential services classified according to scope 
      * Alexa: trigger turn on the lights
      * Alexa: bedtime, turn off WeMo light switches 
 
+## Other Services
+
 
 
