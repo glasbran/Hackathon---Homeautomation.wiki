@@ -11,4 +11,4 @@ Home automation allows the control of doors, e.g. closing the garage door with a
 
 If the power supply or the internet connection is interrupted, the services cannot be processed. This leads to issues, because of network connection problems and disfunction of needed and daily used services. 
 
-Security is a main aspect of the potential, but of the boundaries as well. If you control your door lock with a remote the signal can be used and modified to allow unauthorized access to your home. 
+Security is a main aspect of the potential, but of the boundaries as well. If you control your door lock with a remote the signal can be used and modified to allow unauthorized access to your home. This applies to cars as well, because it is possible to use security gaps and drive the car remotely. 
