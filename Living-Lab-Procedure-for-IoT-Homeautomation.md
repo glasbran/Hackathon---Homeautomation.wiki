@@ -27,4 +27,5 @@ turn the lights off
 
 ### Automation Concept and architecture
 
+lights and sockets are compatible with all controllers / central
 
