@@ -111,7 +111,7 @@ The test was successfull!
 There will be no analysis of the collected data from the implementation phase in this project.
 
 * **Making Conclusion about the hole process:**
-Home devices can be automated. With the Homeautomation the power consumption will be better controlled by inserting the smart device. They can be turned on / off from anywhere. 
+Home devices can be automated. With the Homeautomation the power consumption will be better controlled by inserting the smart device. They can be turned on / off from anywhere. You may also save money
 
 
  
