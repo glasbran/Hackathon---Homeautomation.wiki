@@ -81,7 +81,7 @@ The `server.js` starts the connection to the devices and to the bluemix platform
 
 The `IoTDevice.js` class provides the functions to connect to the Wemo devices and request as well as changing their status.
 
-##Platform
+## Platform
 
 # BlueMix
 
@@ -134,4 +134,89 @@ After a status change, the status will be published to the BlueMix platform
  35                          "json",
  36                          JSON.stringify(status));
  37 }
+```
+
+## Device
+
+# Wemo
+
+The Wemo module
+
+```javascript
+  1 // This module contains helper functions to connect to Belkin Wemo devices.
+  2
+  3 // Events will be emitted to "onDeviceConnect" and "onDeviceStateChange"
+  4
+  5 // @param config: The configuration, containing at least the key 'iotDeviceIP'
+  6 exports.connect = (that, config) => {
+  7     var Wemo = require('wemo-client');
+  8     var wemo = new Wemo();
+  9
+ 10     // The following while-loop + variables is a port scanner, determining which port is currently used by the wemo device
+ 11     var net = require('net');
+ 12
+ 13     // Only documented in the 49152-5 range, but extending the range due to prototyping nature of this project
+ 14     var start = 49150;
+ 15     var end = 49160;
+ 16     var timeout = 2000;
+ 17
+ 18     while (start <= end) {
+ 19
+ 20         var currentPort = start;
+ 21
+ 22         (function(currentPort) {
+ 23             console.log('Checking: ' + currentPort);
+ 24             var s = new net.Socket();
+ 25
+ 26             s.setTimeout(timeout, function() {
+ 27                 // console.log("Timeout on port " + currentPort);
+ 28                 s.destroy();
+ 29             });
+ 30
+ 31             s.connect(currentPort, config.iotDeviceIP, function() {
+ 32                 console.log('OPEN: ' + currentPort);
+ 33                 // Connect to device
+ 34                 console.log("Loading device...");
+ 35                 wemo.load("http://" + config.iotDeviceIP + ":" + currentPort + "/setup.xml", (deviceInfo) => {
+ 36                     console.log("Wemo Device found: " + deviceInfo.friendlyName);
+ 37
+ 38                     var client = wemo.client(deviceInfo);
+ 39                     that.onDeviceConnect(client);
+ 40                     client.on('binaryState', (value) => { that.onDeviceStateChange(value); });
+ 41                     client.on('error', (err) => { console.log(err); });
+ 42                 });
+ 43             });
+ 44
+ 45             s.on('error', function(e) {
+ 46                 // silently catch all errors - assume the port is closed
+ 47                 s.destroy();
+ 48             });
+ 49         })(currentPort);
+ 50
+ 51         start++;
+ 52     }
+ 53 }
+ 54
+ 55 exports.toggle = (that) => {
+ 56     if(that._device && that._status.state != -1) {
+ 57         var newState = (that._status.state == 1 ? 0 : 1);
+ 58         console.log("New state: " + newState);
+ 59         that._DeviceModule.updateState(that);
+ 60         that._device.setBinaryState(newState);
+ 61     } else {
+ 62         console.log("Unable to toggle state");
+ 63     }
+ 64 }
+ 65
+ 66 exports.updateState = (that) => {
+ 67     if(that._device) {
+ 68         that._device.getBinaryState((err, state) => {
+ 69             if(err) {
+ 70                 console.log("Unable to update state: " + err);
+ 71             } else {
+ 72                 that.onDeviceStateChange(state);
+ 73             }
+ 74         });
+ 75     }
+ 76 }
 ```
