@@ -30,3 +30,16 @@ Supports: Wemo Light & Plug switches
 
 # Technical implementation
 The bridge application will be developed as a NodeJS 6 application. In order to gather data and control the devices, [Timon Reinhard's Wemo Client](https://github.com/timonreinhard/wemo-client) will be used. To move the data onto the BlueMix platform and receive events, IBM provides a well documented [NodeJS package](https://github.com/ibm-watson-iot/iot-nodejs). Both were installed folloting their respective tutorial.
+
+# Setup
+The client is written in node.js and contains the following files:
+
+**Bridge:**
+`IoTDevice.js`
+`server.js`
+
+**Platform:**
+`bluemix.js`
+
+**Device:**
+`wemo.js`
