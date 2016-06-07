@@ -58,7 +58,7 @@ lights and switches are compatible with all controllers / central
 * **Set-up a test Platform:** IBM Bluemix
 * **Initiating a test phase:** collect the Technology devices (Lights, Switches, link) and find a way to create a connection with the IBM Bluemix Platform. A Raspberry Pi will be use as a bridge component between the Technology devices and the Test Platform
 * **Use of technology:**  Live Scenarios
-##### Control of Lights
+#### Control of Lights
      * turn on WeMo Switch automatically at sunset
      * automatically turn off your lights when it is time for bed
      * toggle on/off WeMo Switch when you arrive at/leave home  
@@ -66,17 +66,17 @@ lights and switches are compatible with all controllers / central
      * turn on (porch) lights when I get close to home
      * turn on the lights when I wake up
      * lamps adjust their brightness dependent on the environmental light conditions automatically
-##### Energy Saving
+#### Energy Saving
      * log electricity usage (on/off)
      * WeMo notifications (alert if certain energy amount is exceeded)
      * turn a device off after its energy costs more than $... (a day)
      * remind yourself to cut back on electricity when your monthly power usage increases
-##### Communication
-**_Google_**
+#### Communication
+**Google**
      * use (Google) calendar to log when lights are turned on/off
      * monitor daily cost rise (via Mail)
      * track my WeMo bulb usage in Google drive
-**_ Alexa _**
+** Alexa **
      * Alexa: trigger turn on the lights
      * Alexa: bedtime, turn off WeMo light switches 
 
