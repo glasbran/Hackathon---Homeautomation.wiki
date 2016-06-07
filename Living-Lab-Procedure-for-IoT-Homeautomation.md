@@ -2,7 +2,7 @@
 ###  Homeautomation
 residential expansion of building automation
 
-* Target: control and automate lighting
+* **Target:** control and automate lighting
 * Use IBM Bluemix webapp to control lights or electrical Scwitches 
 * Call of switches and link is done with a user interface that is mounted in interaction with the Raspberry Pi via Wifi. Raspberry Pi is single board computer that reads the data with from those devices and send them to the IBM Bluemix Webapp. Access on IBM Bluemix Webapp is possible by using smartphone, tablet computer.
 
@@ -15,13 +15,13 @@ residential expansion of building automation
 
 
 ###  Raspberry Pi
-single board computer that runs on Linux. The connection with the smart device allows him to collect smart device's data and send them via Internet to a webapp (IBM Bluemix IoT platform).
+Single board computer that runs on Linux. The connection with the smart device allows him to collect and send smart device's data via Internet to a webapp (IBM Bluemix IoT platform).
 
 ##  Exploration experiment, evaluate ideas, scenarios and concepts in applications from the real world
  * Technical methods and systems in a house established to increase the quality of living
  * Safe and efficient use of energy by using networked and remotely controllable devices, installations and automated processes
 
-###  scenarios
+###  Scenarios
 * In a high power electrical consumption, a safety message can be issued (sensors) and the user can remotely
 turn the lights off
 
