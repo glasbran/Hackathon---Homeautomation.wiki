@@ -98,6 +98,9 @@ The `bluemix.js` module provides functions to connect a IoTDevice to the Bluemix
   8
   9     const Client = require("../lib/iot-nodejs");
  10
+```
+The following lines provide the variables to connect to the platform. The constant `org` defines the organisation id given by bluemix. Constant `authMethod` defines the authorization method defined by bluemix. 
+```javascript
  11     const org = "awwf5o";
  12     const authMethod = "token";
  13 //    const logLevel = "trace";
@@ -110,6 +113,8 @@ The `bluemix.js` module provides functions to connect a IoTDevice to the Bluemix
  20         "auth-token" : config.platformToken
  21     };
  22
+```
+
  23     var deviceClient = new Client.IotfDevice(platformConfig);
  24     deviceClient.connect();
  25     deviceClient.log.setLevel(logLevel);
