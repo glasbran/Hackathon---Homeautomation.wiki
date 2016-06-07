@@ -27,10 +27,25 @@ turn the lights off
 
 ### Automation Concept and architecture
 
-lights and sockets are compatible with all controllers / central
+lights and switches are compatible with all controllers / central
 
-##Benutzer sind keine Tester, sondern tragen aktiv zum Co-Creation Prozess bei, entwickeln Ideen, innovative Konzepte und zugehörige HW/SW
+**Concept and components of the Smart home**
+**Home networks**	Drahtgebunden: Ethernet (Raspberry Pi)
+                Drahtlos: WIFI
 
-* Zentrale Speicherung und heimweite Nutzung von Video- und Audio Inhalten
+Communication	DSL-Modem, Smartphone
+
+Computer devices	Personal computer, Notebook, Raspberry Pi
+
+Automation devices	Lights, Link , Switches
+
+
+
+
+
+##Users are no testers, but actively contribute to co-creation process, develop ideas, innovative concepts and related hardware / software
+
+* Central storage and home far use of Lights / switches  
+
 
 
