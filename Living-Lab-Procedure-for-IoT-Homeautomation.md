@@ -99,6 +99,10 @@ lights and switches are compatible with all controllers / central
 * **Exploration result analysis and conclusion:** the House can be initially controlled with the use of the various objects (device technology and Raspberry) 
 
 #### Experimentation
+* **Set-up of Living Lab:** there are many devices like Switches and Link functioning in a house’s room.All the devices were mounted. The bulbs were mounted on the table lamp. The table lamps were plugged to the sockets and the switch of the table lamp has been pressed to “on”. Then the testers are sure that all the devices are functioning normally and you can start to test. 
+* **Test of the Soft- and hardware:** turning on and off the devices with the user Interface. During that moment there is an interaction between the smart devices (Switches and link), the Raspberry Pi, the Bluemix Platform and the user interface
+* **Collect Data from tested Soft- and hardware:** no data will be collected in this project. We can take a general example: The errors logs can be collected
+
 #### Evaluation
 
  
