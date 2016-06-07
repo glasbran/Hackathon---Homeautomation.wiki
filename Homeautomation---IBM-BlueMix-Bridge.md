@@ -47,3 +47,31 @@ The client is written in [node.js](https://nodejs.org/) and contains the followi
 **Device:**
 
 `wemo.js`
+
+## Bridge
+The classes and functions of the bridge manage the Smart Wemo devices which are used in the Smart Home System.
+
+# Server
+The `server.js` starts the connection to the devices and to the bluemix platform.
+
+` 22         switch(deviceConfig.iotDeviceClass) {
+ 23             case "WEMO":
+ 24                 DeviceModule = require("./devices/wemo.js");
+ 25                 break;
+ 26             default:
+ 27                 console.log("Unknown device class: " + deviceConfig.iotDeviceClass);
+ 28                 break;
+ 29         }
+ 30
+ 31         switch(deviceConfig.platformClass) {
+ 32             case "BLUEMIX":
+ 33                 PlatformModule = require("./platform/bluemix.js");
+ 34                 break;
+ 35             default:
+ 36                 console.log("Unknown platform class: " + deviceConfig.platformClass);
+ 37                 break;
+ 38         }
+ 39
+ 40         devices.push(new IoTDevice(deviceConfig, DeviceModule, PlatformModule));
+ 41     }
+`
