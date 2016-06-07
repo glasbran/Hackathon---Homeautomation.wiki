@@ -20,9 +20,9 @@ The basis of our homeautomation hackathon is a Raspberry Pi (see Raspberry Pi wi
 
 The MVP of our homeautomation consists of:
 
-     1 
-     2
-     3
+     1 implementing a WeMo Switch onto IBM Bluemix
+     2 enable the customer to use the smart light switch to control the lamps in his house
+     3 the basis functionality is used to gather feedback and learn about the acceptance of the early adopters
 
 # Value Driver
 
