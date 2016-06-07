@@ -48,20 +48,20 @@ lights and switches are compatible with all controllers / central
 
 
 ###Living Lab Process
-1. Co-creation
+ #### Co-creation
 
 * Problem: The Lights and other devices on Sockets are left on and the electricity consumption is out of control
 * Needs: ability to switch the lights and other Devices on socket home far anywhere
 * Idea: Homeautomation
 
-2. Exploration
+ #### Exploration
 * Set-up a test Platform: IBM Bluemix
 * Initiating a test phase: collect the Technology devices (Lights, Switches, link) and find a way to create a connection with the IBM Bluemix Platform. A Raspberry Pi will be use as a bridge component between the Technology devices and the Test Platform
 * Use of technology:  Live Scenarios
 * Exploration result analysis and conclusion: the House can be initially controlled with the use of the various objects (device technology and Raspberry) 
 
-3. Experimentation
-4. Evaluation
+#### Experimentation
+#### Evaluation
 
  
 
