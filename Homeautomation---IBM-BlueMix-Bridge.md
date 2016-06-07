@@ -83,9 +83,9 @@ The `IoTDevice.js` class provides the functions to connect to the Wemo devices a
 
 ##Platform
 
-# Bluemix
+# BlueMix
 
-The `bluemix.js` module provides functions to connect a IoTDevice to the Bluemix platform.
+The `bluemix.js` module provides functions to connect a IoTDevice to the BlueMix platform.
 
 ```javascript
  1 // This module contains helper functions to connect a device to the IBM Bluemix platform
@@ -99,7 +99,7 @@ The `bluemix.js` module provides functions to connect a IoTDevice to the Bluemix
   9     const Client = require("../lib/iot-nodejs");
  10
 ```
-The following lines provide the variables to connect to the platform. The constant `org` defines the organisation id given by bluemix. Constant `authMethod` defines the authorization method defined by bluemix. 
+The following lines provide the variables to connect to the platform. The constant `org` defines the organisation id given by BlueMix. Constant `authMethod` defines the authorization method defined by BlueMix. 
 ```javascript
  11     const org = "awwf5o";
  12     const authMethod = "token";
@@ -114,7 +114,7 @@ The following lines provide the variables to connect to the platform. The consta
  21     };
  22
 ```
-
+In the following lines, the device client is registered using the IBM library. After the connection is setup, the  events `connect`, `command` and `disconnect` subscribed.
 ```javascript
  23     var deviceClient = new Client.IotfDevice(platformConfig);
  24     deviceClient.connect();
@@ -125,7 +125,10 @@ The following lines provide the variables to connect to the platform. The consta
  29     deviceClient.on('disconnect', that.onPlatformDisconnect.bind(that));
  30 }
  31
- 32 // Using the "deviceClient", the "status" will be published to the BlueMix Platform
+```
+After that the status will be published to the BlueMix platform
+```javascript
+ 32 // Using the "deviceClient", the "status" will be published to the BlueMix platform
  33 exports.publishStatus = (deviceClient, status) => {
  34     deviceClient.publish("status",
  35                          "json",
