@@ -25,4 +25,6 @@ Single board computer that runs on Linux. The connection with the smart device a
 * In a high power electrical consumption, a safety message can be issued (sensors) and the user can remotely
 turn the lights off
 
+### Automation Concept and architecture
+
 
