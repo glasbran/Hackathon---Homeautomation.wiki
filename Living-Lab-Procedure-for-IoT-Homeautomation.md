@@ -50,7 +50,7 @@ lights and switches are compatible with all controllers / central
 Living Lab Process
 
 1. Co-creation: 
-* **Problem:** The Lights and other devices on Sockets are left on and the electricity consumption is out of control
+***Problem:** The Lights and other devices on Sockets are left on and the electricity consumption is out of control
 * **Needs:** ability to switch the lights and other Devices on socket home far anywhere
 * **Idea:** Homeautomation
 
