@@ -52,7 +52,7 @@ The client is written in [node.js](https://nodejs.org/) and contains the followi
 The classes and functions of the bridge manage the Smart Wemo devices which are used in the Smart Home System.
 
 # Server
-The `server.js` starts the connection to the devices and to the bluemix platform.
+The `server.js` starts the connection to the devices and to the bluemix platform using the class `IoTDevice.js`.
 
 ```javascript
  22         switch(deviceConfig.iotDeviceClass) {
@@ -75,4 +75,54 @@ The `server.js` starts the connection to the devices and to the bluemix platform
  39
  40         devices.push(new IoTDevice(deviceConfig, DeviceModule, PlatformModule));
  41     }
+```
+
+# IoT Device
+
+The `IoTDevice.js` class provides the functions to connect to the Wemo devices and request as well as changing their status.
+
+##Platform
+
+# Bluemix
+
+The `bluemix.js` module provides functions to connect a IoTDevice to the Bluemix platform.
+
+```javascript
+ 1 // This module contains helper functions to connect a device to the IBM Bluemix platform
+  2
+  3 // Events will be emitted to "onPlatformConnect" "onPlatformDisconnect" and "onPlatformCommand"
+  4
+  5 // @param config: The configuration for the platform, containing at least the keys "type", "id" and "token", as defined by BlueMix.
+  6 exports.connect = (that, config) => {
+  7     console.log("Connecting " + config.platformId + " to BlueMix platform...");
+  8
+  9     const Client = require("../lib/iot-nodejs");
+ 10
+ 11     const org = "awwf5o";
+ 12     const authMethod = "token";
+ 13 //    const logLevel = "trace";
+ 14
+ 15     var platformConfig = {
+ 16         "org" : org,
+ 17         "id" : config.platformId,
+ 18         "type" : config.platformDeviceType,
+ 19         "auth-method" : authMethod,
+ 20         "auth-token" : config.platformToken
+ 21     };
+ 22
+ 23     var deviceClient = new Client.IotfDevice(platformConfig);
+ 24     deviceClient.connect();
+ 25     deviceClient.log.setLevel(logLevel);
+ 26
+ 27     deviceClient.on('connect', () => { that.onPlatformConnect(deviceClient); } );
+ 28     deviceClient.on('command', (commandName, format, payload, topic) =>  that.onPlatformCommand(commandName));
+ 29     deviceClient.on('disconnect', that.onPlatformDisconnect.bind(that));
+ 30 }
+ 31
+ 32 // Using the "deviceClient", the "status" will be published to the BlueMix Platform
+ 33 exports.publishStatus = (deviceClient, status) => {
+ 34     deviceClient.publish("status",
+ 35                          "json",
+ 36                          JSON.stringify(status));
+ 37 }
 ```
