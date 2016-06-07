@@ -11,6 +11,9 @@ This devices allows to control devices plugged into the socket via an app, which
 ### WeMo Switch + Motion
 The WeMo Switch + Motion is an extension of the WeMo Switch which has been described beforehand. This device can be used to switch devices on and off remotely as well. It allows to set schedules easily. The sensor detects motion from up to 10 feet away and remotely turns the device on or of according to the individuals preference. The sensor itself is connected with a cord. Provides a possibility to learn, but still needs interaction like moving through the sensor. This technique includes a reaction time from arriving of the signal to turning on the lights, which can be disturbing for the user.
 
+### WeMo Led Lighting Starter Set
+
+
 ## Osram
 ### Osram LIGHTIFY Starter Kit 
 This kit consists of a lightbulb and a switch for control. The advantage is 80% less energy consumption in comparison to normal lightbulb according to the manufacturer. This kit can also be connected to smart devices (iOS or Android). this decives needs a direct interaction between device and individual as well, like the other devices. This does not provide any additional advatage in comparison to the WeMo products.
