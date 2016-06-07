@@ -3,7 +3,7 @@
 residential expansion of building automation
 
 * **Target:** control and automate lighting
-* Use IBM Bluemix webapp to control lights or electrical Scwitches 
+* Use IBM Bluemix webapp to control lights or electrical Switches 
 * Call of switches and link is done with a user interface that is mounted in interaction with the Raspberry Pi via Wifi. Raspberry Pi is single board computer that reads the data with from those devices and send them to the IBM Bluemix Webapp. Access on IBM Bluemix Webapp is possible by using smartphone, tablet computer.
 
 ##  Connects simultaneous Innovations -and- research processes:IBM Bluemix as IoT platform (PaaS) and Raspberry Pi
