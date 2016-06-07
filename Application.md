@@ -1,5 +1,6 @@
 # Application Credentials
 
+```JSON
 {
   "iotf-service": [
     {
@@ -20,3 +21,4 @@
     }
   ]
 }
+```
