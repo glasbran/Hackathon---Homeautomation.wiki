@@ -29,8 +29,9 @@ turn the lights off
 
 lights and switches are compatible with all controllers / central
 
-**Concept and components of the Smart home**
-**Home networks**	/br Drahtgebunden: Ethernet (Raspberry Pi)
+####**Concept and components of the Smart home**
+**Home networks** 
+Drahtgebunden: Ethernet (Raspberry Pi)
                 Drahtlos: WIFI
 
 Communication	DSL-Modem, Smartphone
