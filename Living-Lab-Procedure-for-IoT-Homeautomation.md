@@ -31,14 +31,14 @@ lights and switches are compatible with all controllers / central
 
 ####**Concept and components of the Smart home**
 **Home networks** 
-Drahtgebunden: Ethernet (Raspberry Pi)
-                Drahtlos: WIFI
+wired: Ethernet (Raspberry Pi)
+wireless: WIFI
 
 Communication	DSL-Modem, Smartphone
 
 Computer devices	Personal computer, Notebook, Raspberry Pi
 
-Automation devices	Lights, Link , Switches
+**Automation devices	**Lights, Link , Switches
 
 
 
