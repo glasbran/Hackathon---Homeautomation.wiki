@@ -13,6 +13,7 @@ The WeMo Switch + Motion is an extension of the WeMo Switch which has been descr
 
 ### WeMo Led Lighting Starter Set
 
+This kit consists of lightbulbs, which can be controlled remotely. It is possible to connect them with an app and turn them on or off from a distance. The lightbulbs are not smart, because they are not enabled to learn about habits and they cannot communicate with the other devices in the house. This means, that this system could be replaced with oldfashioned time switches.
 
 ## Osram
 ### Osram LIGHTIFY Starter Kit 
