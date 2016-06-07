@@ -1,4 +1,13 @@
+The application is the control central for the smart home devices and the interface the users.
+For connecting to the the smart home devices which are configured in the Watson IoT service, the application uses a beta state IBM MQTT interface. The application subscribes for updates for state updates of the iot devices and is able to send commands (e.g. "turn the switch on").
+
+
+# Classes
+
+
+
 # Application Credentials
+These credentials are needed to connect the application to the smart home devices.
 
 ```JSON
 {
