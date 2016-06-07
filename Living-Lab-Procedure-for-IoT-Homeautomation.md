@@ -34,17 +34,8 @@ lights and switches are compatible with all controllers / central
 ![Architektur IoT](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/images/ArchitekturIoT.jpg)
 
 ####**Concept and components of the Smart home**
-**Home networks** 
-wired: Ethernet (Raspberry Pi),
-wireless: WIFI
 
-**Communication**	DSL-Modem, Smartphone
-
-**Computer devices** Personal computer, Notebook, Raspberry Pi
-
-**Automation devices** Lights, Link , Switches
-
-
+![Concept & Components](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/images/ConceptComponent.jpg)
 
 
 
