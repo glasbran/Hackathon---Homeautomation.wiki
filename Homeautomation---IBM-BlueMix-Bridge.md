@@ -115,6 +115,7 @@ The following lines provide the variables to connect to the platform. The consta
  22
 ```
 
+```javascript
  23     var deviceClient = new Client.IotfDevice(platformConfig);
  24     deviceClient.connect();
  25     deviceClient.log.setLevel(logLevel);
