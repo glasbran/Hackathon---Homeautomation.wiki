@@ -13,6 +13,8 @@ residential expansion of building automation
 * Cloud Foundry (3)
 * Open Whisk (4)
 
+![IBM Bluemix](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/images/IBMBluemix.jpg)
+
 
 ###  Raspberry Pi
 Single board computer that runs on Linux. The connection with the smart device allows him to collect and send smart device's data via Internet to a webapp (IBM Bluemix IoT platform).
@@ -28,6 +30,8 @@ turn the lights off
 ### Automation Concept and architecture
 
 lights and switches are compatible with all controllers / central
+
+![Architektur IoT](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/images/ArchitekturIoT.jpg)
 
 ####**Concept and components of the Smart home**
 **Home networks** 
