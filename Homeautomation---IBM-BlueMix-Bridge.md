@@ -126,7 +126,7 @@ In the following lines, the device client is registered using the IBM library. A
  30 }
  31
 ```
-After that the status will be published to the BlueMix platform
+After a status change, the status will be published to the BlueMix platform
 ```javascript
  32 // Using the "deviceClient", the "status" will be published to the BlueMix platform
  33 exports.publishStatus = (deviceClient, status) => {
