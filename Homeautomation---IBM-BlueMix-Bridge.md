@@ -54,7 +54,8 @@ The classes and functions of the bridge manage the Smart Wemo devices which are 
 # Server
 The `server.js` starts the connection to the devices and to the bluemix platform.
 
-``` 22         switch(deviceConfig.iotDeviceClass) {
+```javascript
+ 22         switch(deviceConfig.iotDeviceClass) {
  23             case "WEMO":
  24                 DeviceModule = require("./devices/wemo.js");
  25                 break;
