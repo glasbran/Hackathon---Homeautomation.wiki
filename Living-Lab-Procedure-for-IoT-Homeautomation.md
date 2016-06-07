@@ -104,13 +104,14 @@ lights and switches are compatible with all controllers / central
 * **Collect Data from tested Soft- and hardware:** no data will be collected in this project. We can take a common example: The errors logs can be collected
 
 #### Evaluation
-* **Validation of Living Lab results**
+* **Validation of Living Lab results:**
 The test was successfull! 
 
-* **Analysis of the collected Data at the implementation Phase**
+* **Analysis of the collected Data at the implementation Phase:**
 There will be no analysis of the collected data from the implementation phase in this project.
 
-* **Making Conclusion about the hole process**
+* **Making Conclusion about the hole process:**
+Home devices can be automated. With the Homeautomation the power consumption will be better controlled by inserting the smart device. They can be turned on / off from anywhere. 
 
 
  
