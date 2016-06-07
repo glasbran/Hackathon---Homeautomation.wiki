@@ -72,11 +72,11 @@ lights and switches are compatible with all controllers / central
      * turn a device off after its energy costs more than $... (a day)
      * remind yourself to cut back on electricity when your monthly power usage increases
 ###### Communication
-####### Google
+###### Google
      * use (Google) calendar to log when lights are turned on/off
      * monitor daily cost rise (via Mail)
      * track my WeMo bulb usage in Google drive
-####### Alexa 
+###### Alexa 
      * Alexa: trigger turn on the lights
      * Alexa: bedtime, turn off WeMo light switches 
 
