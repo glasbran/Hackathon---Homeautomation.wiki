@@ -31,7 +31,7 @@ lights and switches are compatible with all controllers / central
 
 ####**Concept and components of the Smart home**
 **Home networks** 
-wired: Ethernet (Raspberry Pi)
+wired: Ethernet (Raspberry Pi),
 wireless: WIFI
 
 **Communication**	DSL-Modem, Smartphone
