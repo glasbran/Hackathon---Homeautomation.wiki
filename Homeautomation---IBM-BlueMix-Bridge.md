@@ -35,11 +35,15 @@ The bridge application will be developed as a NodeJS 6 application. In order to 
 The client is written in node.js and contains the following files:
 
 **Bridge:**
+
 `IoTDevice.js`
+
 `server.js`
 
 **Platform:**
+
 `bluemix.js`
 
 **Device:**
+
 `wemo.js`
