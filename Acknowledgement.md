@@ -1,4 +1,5 @@
 Annika & Lisa:
+
        * Business Model
 
        * MVP & Value Driver 
