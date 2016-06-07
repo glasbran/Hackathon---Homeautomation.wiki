@@ -71,7 +71,7 @@ lights and switches are compatible with all controllers / central
      * WeMo notifications (alert if certain energy amount is exceeded)
      * turn a device off after its energy costs more than $... (a day)
      * remind yourself to cut back on electricity when your monthly power usage increases
-* Communication
+ ### Communication
    * Google
      * use (Google) calendar to log when lights are turned on/off
      * monitor daily cost rise (via Mail)
