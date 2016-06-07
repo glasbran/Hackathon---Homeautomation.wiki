@@ -29,3 +29,8 @@ turn the lights off
 
 lights and sockets are compatible with all controllers / central
 
+##Benutzer sind keine Tester, sondern tragen aktiv zum Co-Creation Prozess bei, entwickeln Ideen, innovative Konzepte und zugehörige HW/SW
+
+* Zentrale Speicherung und heimweite Nutzung von Video- und Audio Inhalten
+
+
