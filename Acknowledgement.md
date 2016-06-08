@@ -11,3 +11,11 @@ Annika & Lisa:
        * Product Description and Criticism
 
        * Services
+
+Tim Ebner
+       * App Development
+       * Administration of the IoT Plattform (create services, add devices)
+       * App MQTT connection to the devices on the IoT Plattform
+       * Provisioning of the App to the IBM Bluemix
+
+
