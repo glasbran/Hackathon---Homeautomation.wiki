@@ -17,7 +17,7 @@ To define the scenario and possible services we are using the Business Model Can
 
 1. [Product Description and Criticism](./Product-Description-and-Criticism) of the given devices
 2. [Technical Architecture](./Technical-Architecture) of our project
-3. [Rasberry Pi Preparation](./Rasberry-Pi-Preparation) shows how the hardware setup of the client is done
+3. [Raspberry Pi Preparation](./Raspberry-Pi-Preparation) shows how the hardware setup of the client is done
 4. [IBM BlueMix Platform Preparation](./IBM-BlueMix-Platform-Preparation) shows the setup of the IoT Platform
 5. [Communication Protocol: MQTT](./MQTT)
 
