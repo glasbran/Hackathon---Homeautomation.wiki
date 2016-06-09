@@ -17,114 +17,114 @@ Name & Link | Language | Supported Devices
 Due to the biggest support and best documentation, we decided to use [Timon Reinhards Wemo Client](https://github.com/timonreinhard/wemo-client).
 
 # Technical implementation
-The bridge application will be developed as a NodeJS 6 application. To move the data onto the BlueMix platform and receive events, IBM provides a well documented [NodeJS package](https://github.com/ibm-watson-iot/iot-nodejs). This module and the library chosen above were installed following their respective tutorial.
+The bridge application was developed as a NodeJS 6 application. During development the extensability was always kept in mind, therefore a very modular approach was chosen, motivating other people, to contribute additional modules in order to expand the functionality of this application further.
 
-# Setup
-The client is written in [node.js](https://nodejs.org/) and contains the following files, which are defined in the following pages:
+After installing NodeJS V.6 and cloning this repository, the application can be started using the following command: `node Bridge/server.js`. The application consists of several parts, which will be presented in the following subsections.
 
-**Bridge:**
+To move the data onto the BlueMix platform and receive events, IBM provides a well documented [NodeJS package](https://github.com/ibm-watson-iot/iot-nodejs). This module and the library chosen above were installed following their respective tutorial.
 
-`IoTDevice.js`
+## Configuration
 
-`server.js`
+The application uses a JSON formatted configuration file, which is loaded during startup. It was designed, following the design principal of an easily extensible application. The file is located at `Bridge/config.json`. It has the following basic format:
 
-**Platform:**
-
-`bluemix.js`
-
-**Device:**
-
-`wemo.js`
-
-## Bridge
-The classes and functions of the bridge manage the Smart Wemo devices which are used in the Smart Home System.
-
-# Server
-The `server.js` starts the connection to the devices and to the bluemix platform using the class `IoTDevice.js`.
-
-```javascript
- 22         switch(deviceConfig.iotDeviceClass) {
- 23             case "WEMO":
- 24                 DeviceModule = require("./devices/wemo.js");
- 25                 break;
- 26             default:
- 27                 console.log("Unknown device class: " + deviceConfig.iotDeviceClass);
- 28                 break;
- 29         }
- 30
- 31         switch(deviceConfig.platformClass) {
- 32             case "BLUEMIX":
- 33                 PlatformModule = require("./platform/bluemix.js");
- 34                 break;
- 35             default:
- 36                 console.log("Unknown platform class: " + deviceConfig.platformClass);
- 37                 break;
- 38         }
- 39
- 40         devices.push(new IoTDevice(deviceConfig, DeviceModule, PlatformModule));
- 41     }
+```JSON
+[
+    {
+        "iotDeviceClass": "SUPPORTED DEVICE CLASS",
+        "iotDeviceName": "Belkin Switch 1",
+        [...]
+        [Additional IoT Device related settings, dependent on the device class and its implementation]
+        [...]
+        "platformClass": "SUPPORTED PLATFORM CLASS",
+        [...]
+        [Additional IoT Platform related settings, dependent on the device class and its implementation]
+        [...]
+    },
+    {
+        [...]
+        [Indefinit additional devices]
+        [...]
+    }
 ```
 
-# IoT Device
+In order to avoid colissions with other module implemenations, platform settings should always start with "platform" and device settings should always start with "iotDevice". A list of all currently supported device an platform classes is given below in the respective sections.
 
-The `IoTDevice.js` class provides the functions to connect to the Wemo devices and request as well as changing their status.
+## Main File
+The central point of execution is the `Bridge/server.js` file. It acts as 'Main Class' and will be executed in order to start the service.
 
-## Platform
+The file reads the above mentioned `Bridge/config.js` file and creates `IoTDevice` objects with the correct modules. Those modules are selected based on the `iotDeviceClass` and `platformClass` key within the configuration file. After creating the objects and storing them in an array, the application iterates over them and starts the connection process by calling the `IoTDevice.connect()` function on each of them.
 
-# BlueMix
+Future additions might include a local webinterface provided by the NodeJS application in order to simplify device configuration.
 
-The `bluemix.js` module provides functions to connect a IoTDevice to the BlueMix platform.
+## IoTDevice Class
 
+The `Bridge/IoTDevice.js` class provides a unified interface for the connection to the IoT platform as well as device depending on the loaded module. During the construction of the object, it gets the respective module handed over together with its specific configuration, defined as part of the `Bridge/config.js`.
+
+The following signatures are available:
 ```javascript
- 1 // This module contains helper functions to connect a device to the IBM Bluemix platform
-  2
-  3 // Events will be emitted to "onPlatformConnect" "onPlatformDisconnect" and "onPlatformCommand"
-  4
-  5 // @param config: The configuration for the platform, containing at least the keys "type", "id" and "token", as defined by BlueMix.
-  6 exports.connect = (that, config) => {
-  7     console.log("Connecting " + config.platformId + " to BlueMix platform...");
-  8
-  9     const Client = require("../lib/iot-nodejs");
- 10
-```
-The following lines provide the variables to connect to the platform. The constant `org` defines the organisation id given by BlueMix. Constant `authMethod` defines the authorization method defined by BlueMix. 
-```javascript
- 11     const org = "awwf5o";
- 12     const authMethod = "token";
- 13 //    const logLevel = "trace";
- 14
- 15     var platformConfig = {
- 16         "org" : org,
- 17         "id" : config.platformId,
- 18         "type" : config.platformDeviceType,
- 19         "auth-method" : authMethod,
- 20         "auth-token" : config.platformToken
- 21     };
- 22
-```
-In the following lines, the device client is registered using the IBM library. After the connection is setup, the  events `connect`, `command` and `disconnect` subscribed.
-```javascript
- 23     var deviceClient = new Client.IotfDevice(platformConfig);
- 24     deviceClient.connect();
- 25     deviceClient.log.setLevel(logLevel);
- 26
- 27     deviceClient.on('connect', () => { that.onPlatformConnect(deviceClient); } );
- 28     deviceClient.on('command', (commandName, format, payload, topic) =>  that.onPlatformCommand(commandName));
- 29     deviceClient.on('disconnect', that.onPlatformDisconnect.bind(that));
- 30 }
- 31
-```
-After a status change, the status will be published to the BlueMix platform
-```javascript
- 32 // Using the "deviceClient", the "status" will be published to the BlueMix platform
- 33 exports.publishStatus = (deviceClient, status) => {
- 34     deviceClient.publish("status",
- 35                          "json",
- 36                          JSON.stringify(status));
- 37 }
+class IoTDevice {
+
+    // Constructor with configuration parameters, in order to connect with platform and device
+    // @param config: A JSON configuration, as required by the device and platform modules.
+    // @param device: The IoT device module suitable for this object.
+    // @param platform: The IoT platform module suitable for this object.
+    constructor(config, DeviceModule, PlatformModule);
+
+    // This function will connect the application with the platform first. After connecting to the platform, the device will be connected upon the onPlatformConnected event
+    connect();
+    
+    // This function will connect the application with the configured device
+    connectDevice();
+
+    // This function will be called, after the device was connected
+    // @param iotDevice: The connected device, which will be stored in the _device variable of the object
+    onDeviceConnect(iotDevice); 
+
+    // This function will be called, after the state of the device changed. It will update its state on the platform as well.
+    // @param value: The new value of the device
+    onDeviceStateChange(value);
+    
+    // This function will connect the device to the IoT platform, specified by the loaded module
+    connectPlatform();
+
+    // This function will be called, after the application was connected to the IoT platform
+    // @param iotPlatform: A reference to the connected IoT platform, stored within the _platform variable of this object
+    onPlatformConnect(iotPlatform);
+
+    // This function will be called, when the application received a command for the device
+    // @param command: The received command
+    onPlatformCommand(command);
+
+    // This function will be called, if the connection between the application and the IoT platform was disconnected
+    onPlatformDisconnect(); 
+
+    // This function sets the status and publishes it to the IoT platform, if available.
+    // @param connected: Indicated if the IoT device is currently connected to the application
+    // @param state: Gives the current state of the IoT device, -1 if unknown
+    setStatus(connected, state); 
+}
 ```
 
-## Device
+## Platform modules
+
+Currently supported IoT platforms:
+* IBM BlueMix, Watson IoT platform
+
+In order to add additional platform modules, one must implement the following functions and emit the specified events, in order to ensure a correct execution of the application.
+
+Function Signatur | Functionality 
+--- | ---
+`connect(IoTDevice, Configuration)` | This function will hand over a reference to the current object, enabling registration of callback functions. Additionally the configuration file read during startup will be completely handed over to the function, in order to access custom configuration fields.
+`publishStatus(IoTDevice._platform, Status)` | This function is used to publish the status of the application to the platform. The new status will be handed over, as well as the reference to the platform object, provided within the `onPlatformConnect` callback.
+
+Event Signature | Functionality
+--- | ---
+`onPlatformConnect(platformReference)` | Emitted after the platform successfully connected, the platform reference will be stored within the `_platform` variable of the IoTDevice class.
+`onPlatformCommand(commandName)` | Emitted after the platform send a command to the device, the commandName will be used to choose the correct behaviour.
+`on PlatformDisconnect()` | Emitted after the platform disconnected.
+
+
+## Device modules
 
 # Wemo
 
