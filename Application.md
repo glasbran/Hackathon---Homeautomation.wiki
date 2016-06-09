@@ -3,6 +3,11 @@ For connecting to the the smart home devices which are configured in the Watson 
 
 A guidline how to create an application and the iot platform your will find in the [Platform Preperation](../wiki/Platform-Preperation) section.
 
+# Connect the application with the devices
+There is great guide from IBM with code examples how you can subscribe to your devices and publish events, commands and status updates:
+[IBM Watson IoT API Guide] (https://docs.internetofthings.ibmcloud.com/de/applications/libraries/java.html)
+
+
 # Link to the control center
 http://hhzha.mybluemix.net/HomeAutomationHHZ/
 
