@@ -15,19 +15,20 @@ To define the scenario and possible services we are using the Business Model Can
 
 ### Architecture
 
-1. [Product Description and Criticism](./Product-Describtion-and-Criticism) of the given devices
+1. [Product Description and Criticism](./Product-Description-and-Criticism) of the given devices
 2. [Rasberry Pi Preparation](./Rasberry-Pi-Preparation) shows how the hardware setup of the client is done
 3. [IBM BlueMix Platform Preparation](./IBM-BlueMix-Platform-Preparation) shows the setup of the IoT Platform
 4. [Communication Protocol: MQTT](./MQTT)
 
 ### Implementation
 
-1. [Web Application: Home Control Center](./Web-Application:-Home-Control-Center)
+1. [Web Application: Home Control Center](./Web-Application-Home-Control-Center)
 2. [Local Device Bridge Implementation](./Local-Device-Bridge-Implementation)
 
 ## Additional information
 
 [Final presentation](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/assets/IoTHackathonPresentation.pptx)
+
 [Acknowledgement](./Acknowledgement)
 
 
