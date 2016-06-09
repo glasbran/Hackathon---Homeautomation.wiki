@@ -1,35 +1,23 @@
 This page documents the application running on the local Raspberry Pi, enabling the connection between the Homeautomation devices and the IBM BlueMix platform.
 
 # Helper Libraries
-Due to the reduced scope of this project, the re-use of previously developed home control applications is required. Unfortunately there has not been any endavour to bridge Homekit enabled devices into the IBM BlueMix cloud platform. However there has been projects, trying to control different devices without the need of a smartphone. We will use their skeleton to collect the data and provide an interface to control the devices.
+Due to the reduced scope of this project, the re-use of previously developed home control applications is required. Unfortunately there has not been any endavour to bridge Homekit enabled devices into an IoT platform. However there has been projects, trying to control different devices without the need of a smartphone. We will use their skeleton to collect the data and provide an interface to control the devices.
 
-In the upcoming chapter we will present libraries we found, collected and finally evaluated for their applicability.
+Name & Link | Language | Supported Devices
+--- | --- | ---
+[Ouimeaux](https://github.com/iancmcc/ouimeaux) | Python  | WeMo Switch, Light Switch, Insight Switch and Motion
+[Wemo Java Server](https://sites.google.com/site/mppsuite/downloads/wemoserver-java) | Java | Unknown
+[Wemo Client](https://github.com/timonreinhard/wemo-client) | NodeJS | Wemo Switch, Wemo Motion, Wemo Insight Switch, Wemo Maker, Wemo Link, Wemo LED Bulb, OSRAM Lightify Flex RGBW, OSRAM Lightify Tunable White (untested), OSRAM Gardenspot Mini RGB (untested), Wemo Light Switch
+[Belkin Wemo SDK](http://developers.belkin.com/wemo/sdk) | iOS & Android | Unknown
+[WEMO WITHOUT A SMARTPHONE](http://hackaday.com/2013/02/23/wemo-without-a-smartphone/) | Python | Wemo Switch
+[Script to control Belkin WeMo #1](http://wemo.forumatic.com/viewtopic.php?f=2&t=5) | Bash Shell | Wemo Switch (untested) 
+[Script to control Belkin WeMo #2](http://moderntoil.com/?p=839&cpage=1) | Bash Shell | Wemo Switch (untested)
+[WEMO Control Center](http://www.instructables.com/id/Raspberry-Pi-WEMO-Control-Center/?ALLSTEPS) | Python | Wemo Light & Plug switches
 
-## Wemo
-[Python Control](https://github.com/iancmcc/ouimeaux)
-Supports: WeMo Switch, Light Switch, Insight Switch and Motion
-
-[Wemo Java Server](https://sites.google.com/site/mppsuite/downloads/wemoserver-java)
-Supports: Unknown
-
-[Wemo Client](https://github.com/timonreinhard/wemo-client)
-Supports: Wemo Switch, Wemo Motion, Wemo Insight Switch, Wemo Maker, Wemo Link, Wemo LED Bulb, OSRAM Lightify Flex RGBW, OSRAM Lightify Tunable White (untested), OSRAM Gardenspot Mini RGB (untested), Wemo Light Switch
-
-[Belkin Wemo SDK for iOS and Android](http://developers.belkin.com/wemo/sdk)
-Supports: Unknown
-
-[WEMO WITHOUT A SMARTPHONE](http://hackaday.com/2013/02/23/wemo-without-a-smartphone/)
-Supports: Wemo Switch
-
-[Script to control Belkin WeMo #1](http://wemo.forumatic.com/viewtopic.php?f=2&t=5)
-[Script to control Belkin WeMo #2](http://moderntoil.com/?p=839&cpage=1)
-Supports: Wemo Switch (untested)
-
-[Raspberry Pi WEMO Control Center](http://www.instructables.com/id/Raspberry-Pi-WEMO-Control-Center/?ALLSTEPS)
-Supports: Wemo Light & Plug switches
+Due to the biggest support and best documentation, we decided to use [Timon Reinhards Wemo Client](https://github.com/timonreinhard/wemo-client).
 
 # Technical implementation
-The bridge application will be developed as a NodeJS 6 application. In order to gather data and control the devices, [Timon Reinhard's Wemo Client](https://github.com/timonreinhard/wemo-client) will be used. To move the data onto the BlueMix platform and receive events, IBM provides a well documented [NodeJS package](https://github.com/ibm-watson-iot/iot-nodejs). Both were installed following their respective tutorial.
+The bridge application will be developed as a NodeJS 6 application. To move the data onto the BlueMix platform and receive events, IBM provides a well documented [NodeJS package](https://github.com/ibm-watson-iot/iot-nodejs). This module and the library chosen above were installed following their respective tutorial.
 
 # Setup
 The client is written in [node.js](https://nodejs.org/) and contains the following files, which are defined in the following pages:
