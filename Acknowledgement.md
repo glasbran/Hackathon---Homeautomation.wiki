@@ -7,11 +7,16 @@ Annika & Lisa:
 * Services
 
 Tim Ebner:
-* App Development
+* Web-App Development
 * Administration of the IoT Plattform (create services, add devices)
 * App MQTT connection to the devices on the IoT Plattform
 * Provisioning of the App to the IBM Bluemix
-* Application Documentation ([Application](../wiki/Application), [Platform Preperation](../wiki/Platform-Preperation) and [MQTT](../wiki/MQTT))
+* Application Documentation ([Application](./Application), [Platform Preperation](.Platform-Preperation) and [MQTT](./MQTT))
 
+Frank Steiler:
+* [Technical Architecture](./Technical-Architecture)
+* Git Platform Maintenance
+* [Bridge platform setup & maintenance](./Rasberry-Pi-Preparation)
+* [Local Device Bridge Implementation](./Local-Device-Bridge-Implementation)
 
 
