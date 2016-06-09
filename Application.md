@@ -3,7 +3,7 @@ For connecting to the the smart home devices which are configured in the Watson 
 
 A guidline how to create an application and the iot platform your will find in the [Platform Preperation](../wiki/Platform-Preperation) section.
 
-#Link to the control center
+# Link to the control center
 http://hhzha.mybluemix.net/HomeAutomationHHZ/
 
 # Application Credentials
