@@ -1,6 +1,6 @@
 The IBM Watson IoT Platform uses MQTT for the communication between the devices and the platform and between the platform and the applications. Every device in the platform has three channels (commands, events and status) where the physical devices and applications can subscribe and publish to.
 
-
+![MQTT Communication Ways](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/images/MQTTCommunicationWays.jpg)
 
 # Bidirectional communication in our use case
  
