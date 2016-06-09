@@ -10,7 +10,7 @@
 
 1. [Product Description and Criticism of the given devices](./Product-Description-and-Criticism) 
 2. [Technical Architecture of our project](./Technical-Architecture) 
-3. [Rasberry Pi Hardware Preparation](./Rasberry-Pi-Preparation)
+3. [Raspberry Pi Hardware Preparation](./Rasberry-Pi-Preparation)
 4. [IBM BlueMix Platform Preparation](./IBM-BlueMix-Platform-Preparation)
 5. [Communication Protocol: MQTT](./MQTT)
 
