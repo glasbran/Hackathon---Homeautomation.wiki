@@ -52,7 +52,7 @@ In order to avoid colissions with other module implemenations, platform settings
 ## Main File
 The central point of execution is the `Bridge/server.js` file. It acts as 'Main Class' and will be executed in order to start the service.
 
-The file reads the above mentioned `Bridge/config.js` file and creates `IoTDevice` objects with the correct modules. Those modules are selected based on the `iotDeviceClass` and `platformClass` key within the configuration file. After creating the objects and storing them in an array, the application iterates over them and starts the connection process by calling the `IoTDevice.connect()` function on each of them.
+The file reads the above mentioned `Bridge/config.js` file and creates `IoTDevice` objects with the correct modules. Those modules are selected based on the `iotDeviceClass` and `platformClass` key within the configuration file. In case further devices and platforms need to be supported, this process has to be modified. After creating the objects and storing them in an array, the application iterates over them and starts the connection process by calling the `IoTDevice.connect()` function on each of them.
 
 Future additions might include a local webinterface provided by the NodeJS application in order to simplify device configuration.
 
@@ -105,16 +105,16 @@ class IoTDevice {
 }
 ```
 
-## Platform modules
+## Platform module
 
 Currently supported IoT platforms:
 * IBM BlueMix, Watson IoT platform
 
-In order to add additional platform modules, one must implement the following functions and emit the specified events, in order to ensure a correct execution of the application.
+The modules can be found in the `Bridge/platform/` folder. In order to add additional platform modules, one must implement the following functions and emit the specified events, in order to ensure a correct execution of the application.
 
 Function Signatur | Functionality 
 --- | ---
-`connect(IoTDevice, Configuration)` | This function will hand over a reference to the current object, enabling registration of callback functions. Additionally the configuration file read during startup will be completely handed over to the function, in order to access custom configuration fields.
+`connect(IoTDevice, Configuration)` | This function connect the application to the specified IoT platform. It will hand over a reference to the current object, enabling registration of callback functions. Additionally the configuration file read during startup will be completely handed over to the function, in order to access custom configuration fields.
 `publishStatus(IoTDevice._platform, Status)` | This function is used to publish the status of the application to the platform. The new status will be handed over, as well as the reference to the platform object, provided within the `onPlatformConnect` callback.
 
 Event Signature | Functionality
@@ -126,85 +126,21 @@ Event Signature | Functionality
 
 ## Device modules
 
-# Wemo
+Currently supported IoT devices:
+* Belkin Wemo Switch
 
-The Wemo module
+The modules can be found in the `Bridge/devices/` folder. In order to add additional device modules, one must implement the following functions and emit the specified events, in order to ensure a correct execution of the application.
 
-```javascript
-  1 // This module contains helper functions to connect to Belkin Wemo devices.
-  2
-  3 // Events will be emitted to "onDeviceConnect" and "onDeviceStateChange"
-  4
-  5 // @param config: The configuration, containing at least the key 'iotDeviceIP'
-  6 exports.connect = (that, config) => {
-  7     var Wemo = require('wemo-client');
-  8     var wemo = new Wemo();
-  9
- 10     // The following while-loop + variables is a port scanner, determining which port is currently used by the wemo device
- 11     var net = require('net');
- 12
- 13     // Only documented in the 49152-5 range, but extending the range due to prototyping nature of this project
- 14     var start = 49150;
- 15     var end = 49160;
- 16     var timeout = 2000;
- 17
- 18     while (start <= end) {
- 19
- 20         var currentPort = start;
- 21
- 22         (function(currentPort) {
- 23             console.log('Checking: ' + currentPort);
- 24             var s = new net.Socket();
- 25
- 26             s.setTimeout(timeout, function() {
- 27                 // console.log("Timeout on port " + currentPort);
- 28                 s.destroy();
- 29             });
- 30
- 31             s.connect(currentPort, config.iotDeviceIP, function() {
- 32                 console.log('OPEN: ' + currentPort);
- 33                 // Connect to device
- 34                 console.log("Loading device...");
- 35                 wemo.load("http://" + config.iotDeviceIP + ":" + currentPort + "/setup.xml", (deviceInfo) => {
- 36                     console.log("Wemo Device found: " + deviceInfo.friendlyName);
- 37
- 38                     var client = wemo.client(deviceInfo);
- 39                     that.onDeviceConnect(client);
- 40                     client.on('binaryState', (value) => { that.onDeviceStateChange(value); });
- 41                     client.on('error', (err) => { console.log(err); });
- 42                 });
- 43             });
- 44
- 45             s.on('error', function(e) {
- 46                 // silently catch all errors - assume the port is closed
- 47                 s.destroy();
- 48             });
- 49         })(currentPort);
- 50
- 51         start++;
- 52     }
- 53 }
- 54
- 55 exports.toggle = (that) => {
- 56     if(that._device && that._status.state != -1) {
- 57         var newState = (that._status.state == 1 ? 0 : 1);
- 58         console.log("New state: " + newState);
- 59         that._DeviceModule.updateState(that);
- 60         that._device.setBinaryState(newState);
- 61     } else {
- 62         console.log("Unable to toggle state");
- 63     }
- 64 }
- 65
- 66 exports.updateState = (that) => {
- 67     if(that._device) {
- 68         that._device.getBinaryState((err, state) => {
- 69             if(err) {
- 70                 console.log("Unable to update state: " + err);
- 71             } else {
- 72                 that.onDeviceStateChange(state);
- 73             }
- 74         });
- 75     }
- 76 }
-```
+Function Signatur | Functionality 
+--- | ---
+`connect(IoTDevice, Configuration)` | This function will connect the application to the IoT device. It hands over a reference to the current object, enabling registration of callback functions. Additionally the configuration file read during startup will be completely handed over to the function, in order to access custom configuration fields.
+`toggle(IoTDevice)` | This function toggles the state of the IoT device. A reference to the IoT object is handed over. 
+`updateStatus(IoTDevice)` | This function should get the current state of the device and update it through the `IoTDevice.onStateChange()` function.
+
+Event Signature | Functionality
+--- | ---
+`onDeviceConnected(deviceReference)` | This event will be emitted upon the successful connection to the IoT device. The device reference will be stored within the `_device` variable of the IoTDevice class.
+`onDeviceStateChange(value)` | This event will be emitted upon the detection of a changed state. `value` will be used to update the IoT platform.
+
+# Further development
+* Completely decouple the IoTDevice class from the currently implemented modules, including allowing non-binary states and including command execution and callbacks into modules
