@@ -1,30 +1,33 @@
-#Welcome to the Hackathon - Homeautomation wiki!
-This Wiki provides the backround of the implementation as well as the planning background.
+# Welcome to the Hackathon - Homeautomation wiki!
+This Wiki provides further information and documentation about the 2016 IoT-Hackathon at the Hermann-Hollerith-Zentrum in Böblingen, Germany. The functionalities were implemented during a two day hackathon as a part of the lecture "Internet of Things".
 
-##Sites
+## Table of contents
 
-###Approach and Strategy
+### Approach and Strategy
+
 To define the scenario and possible services we are using the Business Model Canvas approach. For the design and implementation of the IoT platform we are following the IdeaLab approach.
 
-Describing the [Business Model](../wiki/Business-Model)
+1. Describing the [Business Model](./Business-Model)
+2. Describing the [MVP & Value Driver](./MVP-&-Value-Driver)
+3. Describing the [Living Lab Procedure](./Living-Lab-Procedure-for-IoT-Homeautomation)
+3. Which are the [Possibilities, Potential and Boundaries](./Possibilities,-Potential-and-Boundaries) of the platform
+4. Possible [Services](./Services) that could be implemented
 
-Describing the [MVP & Value Driver](../wiki/MVP-&-Value-Driver)
+### Architecture
 
-Which are the [Possibilities, Potential and Boundries](../wiki/Possibilities,-Potential-and-Boundaries) of the platform
+1. [Product Description and Criticism](./Product-Describtion-and-Criticism) of the given devices
+2. [Rasberry Pi Preparation](./Rasberry-Pi-Preparation) shows how the hardware setup of the client is done
+3. [IBM BlueMix Platform Preparation](./IBM-BlueMix-Platform-Preparation) shows the setup of the IoT Platform
+4. [Communication Protocol: MQTT](./MQTT)
 
-[Presentation](../wiki/Presentation) of the results
+### Implementation
 
-Possible [Services](../wiki/Services) that could be implemented
+1. [Web Application: Home Control Center](./Web-Application:-Home-Control-Center)
+2. [Local Device Bridge Implementation](./Local-Device-Bridge-Implementation)
 
+## Additional information
 
-
-###Implementation
-
-
-###Architecture
-
-[Product Description and Criticism](../wiki/Product-Describtion-and-Criticism) of the given devices
-
-[Rasberry Pi preperation](../wiki/Rasberry-Pi-preperation) shows how the hardware setup of the client is done
+[Final presentation](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/assets/IoTHackathonPresentation.pptx)
+[Acknowledgement](./Acknowledgement)
 
 
