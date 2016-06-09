@@ -1,3 +1,5 @@
+This project was enabled by Prof. Dr. Christian Decker. The work of the project was split between the six members of the team as follows: 
+
 Annika & Lisa:
 * Business Model
 * MVP & Value Driver 
@@ -13,10 +15,9 @@ Tim Ebner:
 * Provisioning of the App to the IBM Bluemix
 * Application Documentation ([Application](./Application), [Platform Preperation](.Platform-Preperation) and [MQTT](./MQTT))
 
-Frank Steiler:
+[Frank Steiler](https://www.github.com/steilerDev):
 * [Technical Architecture](./Technical-Architecture)
 * Git Platform Maintenance
 * [Bridge platform setup & maintenance](./Rasberry-Pi-Preparation)
 * [Local Device Bridge Implementation](./Local-Device-Bridge-Implementation)
-
 
