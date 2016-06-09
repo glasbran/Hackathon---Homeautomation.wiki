@@ -1,5 +1,8 @@
 This page explains the preparations done on the Raspberry Pi, in order to setup the environment.
 
+# Quick start
+In case you want to reproduce this project, we [provide the image of our Pi](http://raw.steilerDev.de/glasbran/Hackathon---Homeautomation/hackathon_pi.img.gz), which you can download and [install](https://www.raspberrypi.org/documentation/installation/installing-images/) to your Raspberry Pi 1 Model B with a compatible USB Wifi Dongle (we used the [Bolse 300mbps Wifi Wireless-N USB adapter](http://www.mybolse.com/product/detail_B00HZYXHJU.html), we haven't tested other dongles, however make sure your dongle is compatible with Linux).
+
 # OS Installation
 The operating system Raspbian was chosen to be used in this project. The system was installed on on a fresh FAT32 formatted Samsung SDHC card with a capacity of 8GB. The latest build (as of 5th of June 2016) from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/) was used. The "command line" installation process described [here](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md) was used in order to finalise the initial setup.
 
