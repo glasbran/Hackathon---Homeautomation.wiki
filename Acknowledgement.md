@@ -29,3 +29,7 @@ Konstantin Garidis:
 * VPN Connection
 * Documentation
 
+Elisabeth Mpessa
+* Presentation of the Living Lab's developing process in all the phases of the project
+* Representation of the technical IoT-Architekture 
+
