@@ -39,10 +39,10 @@ To be able to build a VPN connection from the BlueMix Platform to the client (Ra
 
 ##Container Configuration
 
-container is set as seen in the screenshot. A standard [BlueMix image](https://console.ng.bluemix.net/docs/containers/container_images_adding_ov.html#container_images_adding_ov) which supports Java was used with no alterations.
+The container is set as seen in the screenshot. A standard [BlueMix image](https://console.ng.bluemix.net/docs/containers/container_images_adding_ov.html#container_images_adding_ov) which supports Java was used with no alterations.
 
 
-![Container configuration](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/images/ContainerSettings.jpg)
+![Container configuration](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/images/ContainterSettings.JPG)
 
 Now Apps and services can be setup in the container and are reachable via the containers IP. After setting up the VPN a secure connection is provided to the user. This ensures, that the HomeAutomation System is a closed network only reachable from within the network (see graphic in next section).  
 #BlueMix VPN Connection to Client
