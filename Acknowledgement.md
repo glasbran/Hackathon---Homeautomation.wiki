@@ -25,6 +25,7 @@ Konstantin Garidis:
 * Technichal Architecture
 * Supporting Development
 * Setting up WeMo Infrastructure
+* Raspberry Pi Preparation
 * VPN Connection
 * Documentation
 
