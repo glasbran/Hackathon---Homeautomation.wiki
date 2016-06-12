@@ -25,7 +25,7 @@
 -	Gratulations! Now you are ready to publish data and subscribe for information to your created device.
 
 #Organisation
-To work on the same platform a organisation has to be specified in BlueMix.
+To be able to work on the same platform a organisation has to be specified in BlueMix and the Teammembers have to be invited and given needed rights.
 
 Organisation name: HomeAutomation
 
