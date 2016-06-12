@@ -21,3 +21,10 @@ Tim Ebner:
 * [Bridge platform setup & maintenance](./Rasberry-Pi-Preparation)
 * [Local Device Bridge Implementation](./Local-Device-Bridge-Implementation)
 
+Konstantin Garidis:
+* Technichal Architecture
+* Supporting Development
+* Setting up WeMo Infrastructure
+* VPN Connection
+* Documentation
+
