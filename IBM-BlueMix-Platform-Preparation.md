@@ -32,7 +32,7 @@ Organisation name: HomeAutomation
 Departement: dev
 
 
->**The following text is *depricated* as there is no VPN needed to connect the client to the platform**
+>**The following text is *obsolete* as there is no VPN needed to connect the gateway to the platform**
  
 #Container
 To be able to build a VPN connection from the BlueMix Platform to the client (Rasberry Pi), there has to be a container on the BlueMix Platform with which the client can build the VPN connection. In this container or container group the VPN is build up. Source for the configuration is the BlueMix help for container, which is linked in the sources section.
