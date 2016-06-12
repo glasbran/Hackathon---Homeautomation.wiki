@@ -39,8 +39,12 @@ To be able to build a VPN connection from the BlueMix Platform to the client (Ra
 
 ##Container Configuration
 
+container is set as seen in the screenshot. A standard [BlueMix image](https://console.ng.bluemix.net/docs/containers/container_images_adding_ov.html#container_images_adding_ov) which supports Java was used with no alterations.
 
 
+![Container configuration](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/images/ContainerSettings.jpg)
+
+Now Apps and services can be setup in the container and are reachable via the containers IP. After setting up the VPN a secure connection is provided to the user. This ensures, that the HomeAutomation System is a closed network only reachable from within the network (see graphic in next section).  
 #BlueMix VPN Connection to Client
 ##Introduction
 As the Rasberry Pi is connectet to the internet via the University Network. A secure connection has to be put up to connect our client with the Bluemix Platform. Our Setup for the VPN connection is described here. The Bluemix documentation is used as source.
