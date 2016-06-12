@@ -30,6 +30,7 @@ Konstantin Garidis:
 * Documentation
 
 Elisabeth Mpessa
-* Presentation of the Living Lab's developing process in all the phases of the project
-* Representation of the technical IoT-Architekture 
+* Presentation of the Living Lab's concrete developing process in all the phases of the project
+* Illustration of technical IoT-architecture for Home Automation
+* Documentation
 
