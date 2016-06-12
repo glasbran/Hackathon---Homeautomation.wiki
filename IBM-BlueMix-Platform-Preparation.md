@@ -35,7 +35,7 @@ Departement: dev
 >**The following text is *obsolete* as there is no VPN needed to connect the gateway to the platform**
  
 #Container
-To be able to build a VPN connection from the BlueMix Platform to the client (Rasberry Pi), there has to be a container on the BlueMix Platform with which the client can build the VPN connection. In this container or container group the VPN is build up. Source for the configuration is the BlueMix help for container, which is linked in the sources section.
+To be able to build a VPN connection from the BlueMix Platform to the client (Raspberry Pi), there has to be a container on the BlueMix Platform with which the client can build the VPN connection. In this container or container group the VPN is build up. Source for the configuration is the BlueMix help for container, which is linked in the sources section.
 
 ##Container Configuration
 
@@ -47,13 +47,13 @@ The container is set as seen in the screenshot. A standard [BlueMix image](https
 Now Apps and services can be setup in the container and are reachable via the containers IP. After setting up the VPN a secure connection is provided to the user. This ensures, that the HomeAutomation System is a closed network only reachable from within the network (see graphic in next section).  
 #BlueMix VPN Connection to Client
 ##Introduction
-As the Rasberry Pi is connectet to the internet via the University Network. A secure connection has to be put up to connect our client with the Bluemix Platform. Our Setup for the VPN connection is described here. The Bluemix documentation is used as source.
+As the Raspberry Pi is connectet to the internet via the University Network. A secure connection has to be put up to connect our client with the Bluemix Platform. Our Setup for the VPN connection is described here. The Bluemix documentation is used as source.
 
 ![Architecture with VPN](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/images/ArchitekturIoT_VPN.jpg)
 
 ##Setup
 
-1. [install strongSwan](https://console.ng.bluemix.net/docs/services/vpn/vpn_onpremises.html#onpremises) on the gateway (Rasberry Pi)
+1. [install strongSwan](https://console.ng.bluemix.net/docs/services/vpn/vpn_onpremises.html#onpremises) on the gateway (Raspberry Pi)
 2. [configure gateway](https://console.ng.bluemix.net/docs/services/vpn/index.html#gateway) according to your VPN settings
 3. [configure IKE-settings](https://console.ng.bluemix.net/docs/services/vpn/index.html)
 4. [configure  IPSec-settings] (https://console.ng.bluemix.net/docs/services/vpn/index.html)
