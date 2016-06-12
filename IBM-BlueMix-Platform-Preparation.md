@@ -59,6 +59,10 @@ As the Rasberry Pi is connectet to the internet via the University Network. A se
 4. [configure  IPSec-settings] (https://console.ng.bluemix.net/docs/services/vpn/index.html)
 5. [connect to SoftLayer-Server (StrongSwan on gateway)](https://console.ng.bluemix.net/docs/services/vpn/index.html)
 
+## Review
+During the process of implementing the gateway and connecting the devices, we realized that for basic functionality there is no VPN needed. How the devices connect can be looked up at the pages:
+*[Web Application Home Control Center](https://github.com/glasbran/Hackathon---Homeautomation/wiki/Web-Application-Home-Control-Center)
+*[Local Device Bridge Implementation](https://github.com/glasbran/Hackathon---Homeautomation/wiki/Local-Device-Bridge-Implementation)
 #Sources
 
 https://console.ng.bluemix.net/docs/services/vpn/vpn_overview.html#vpn_overview
