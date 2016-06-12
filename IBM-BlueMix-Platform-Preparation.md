@@ -43,8 +43,17 @@ To be able to build a VPN connection from the BlueMix Platform to the client (Ra
 
 #BlueMix VPN Connection to Client
 ##Introduction
-As the Rasberry Pi is connectet to the internet via the University Network. A secure connection has to be put up to connect our client with the Bluemix Platform. Our Setup for the VPN connection is described hear. The Bluemix documentation is used as source.
+As the Rasberry Pi is connectet to the internet via the University Network. A secure connection has to be put up to connect our client with the Bluemix Platform. Our Setup for the VPN connection is described here. The Bluemix documentation is used as source.
 
+![Architecture with VPN](https://raw.githubusercontent.com/wiki/glasbran/Hackathon---Homeautomation/images/ArchitekturIoT_VPN.jpg)
+
+##Setup
+
+1. [install strongSwan](https://console.ng.bluemix.net/docs/services/vpn/vpn_onpremises.html#onpremises) on the gateway (Rasberry Pi)
+2. [configure gateway](https://console.ng.bluemix.net/docs/services/vpn/index.html#gateway) according to your VPN settings
+3. [configure IKE-settings](https://console.ng.bluemix.net/docs/services/vpn/index.html)
+4. [configure  IPSec-settings] (https://console.ng.bluemix.net/docs/services/vpn/index.html)
+5. [connect to SoftLayer-Server (StrongSwan on gateway)](https://console.ng.bluemix.net/docs/services/vpn/index.html)
 
 #Sources
 

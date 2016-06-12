@@ -10,7 +10,7 @@ There is great guide from IBM with code examples how you can subscribe to your d
 
 # Link to the control center
 http://hhzha.mybluemix.net/HomeAutomationHHZ/
-
+  
 # Application Credentials
 These credentials are needed to connect the application to the smart home devices.
 
