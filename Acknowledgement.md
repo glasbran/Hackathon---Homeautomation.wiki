@@ -25,12 +25,10 @@ Konstantin Garidis:
 * Technichal Architecture
 * Supporting Development
 * Setting up WeMo Infrastructure
-* Raspberry Pi Preparation
 * VPN Connection
-* Documentation
+* Support with Documentation
 
 Elisabeth Mpessa
 * Presentation of the Living Lab's concrete developing process in all the phases of the project
-* Illustration of the complete technical IoT-architecture for Home Automation
-* Documentation
+* Support with Documentation
 
