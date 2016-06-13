@@ -105,13 +105,13 @@ lights and switches are compatible with all controllers / central
 
 #### Evaluation
 * **Validation of Living Lab results:**
-The test was successfull! 
+The process was successfull! 
 
 * **Analysis of the collected Data at the implementation Phase:**
 There will be no analysis of the collected data from the implementation phase in this project.
 
 * **Making Conclusion about the hole process:**
-Home devices can be automated. With the Homeautomation the power consumption will be better controlled by inserting the smart device. They can be turned on / off from anywhere. You may also save money
+Home devices can be automated. With the Homeautomation the power consumption will be better controlled by inserting the smart devices. They can be turned on / off from anywhere. You may also save money.
 
 
  
